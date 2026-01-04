@@ -1,0 +1,25 @@
+                       Shell commands
+
+commands         functions
+
+pwd          (print working directory)
+ls           (list Directory)
+cd           (change directory)
+mkdir        (Create directory)
+rmdir        (delete empty folder)
+rm           (delete file)
+rm-r         (delet folder)
+cp           (copy file)
+cat          (view file)
+touch        (create file)
+nano/vim     (text editor)
+who          (login user date)
+whoami       (login user in pc)
+sudo         (administrator permition)
+uname        (show system info)
+df           (disk space)
+du           (directory size)
+free         (memory usage)
+chmod        (change permition)
+chown        (change owner)
+echo         (print  "")
